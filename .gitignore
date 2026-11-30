@@ -1,0 +1,33 @@
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Java / Maven
+**/target/
+**/build/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+*.log
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/.vite/
+frontend/*.local
+
+# Databases and generated files
+*.mv.db
+*.trace.db
+*.sqlite
+*.sqlite3
+
+# IDEs and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
